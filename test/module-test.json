@@ -1,0 +1,9 @@
+{
+  "views": [
+    {"view": "level", "minModules": 20, "models": ["M406L"]}
+  ],
+  "rust": {"crates": ["wbs-leveler"]},
+  "api": [
+    {"path": "/api/racks", "keys": ["modules", "racks"]}
+  ]
+}
