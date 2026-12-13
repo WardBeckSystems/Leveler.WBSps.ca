@@ -32,7 +32,7 @@ const PANEL: Panel = {
     { kind: 'html', key: 'label', at: [C, 186], w: 52 },
     { kind: 'html', key: 'target', at: [C, 175], w: 52 },
     { kind: 'html', key: 'gain', at: [C, 165], w: 52 },
-    { kind: 'knob', key: 'target_lufs', label: 'TARGET', at: [C, 143], d: 16, barrel: true, min: -24, max: -16, step: 0.5, unit: 'LUFS', ticks: 9, scale: [[-24, '-24'], [-23, '-23'], [-20, '-20'], [-18, '-18'], [-16, '-16']] },
+    { kind: 'knob', key: 'target_lufs', label: 'TARGET', at: [C, 143], d: 16, barrel: true, min: -24, max: -16, step: 0.5, unit: 'LUFS', ticks: 9, scale: [[-24, '-24'], [-22, '-22'], [-20, '-20'], [-18, '-18'], [-16, '-16']] },
     { kind: 'text', at: [C, 125], s: 'TARGET LUFS' },
     { kind: 'knob', key: 'max_gain_db', label: 'MAX GAIN', at: [L, 110], d: 12, min: 0, max: 15, step: 0.5, unit: 'dB', ticks: 4, scale: [[0, '0'], [6, '6'], [15, '15']] },
     { kind: 'text', at: [L, 98], s: 'MAX ±dB', size: 2 },
