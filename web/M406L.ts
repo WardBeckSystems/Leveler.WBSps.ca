@@ -19,6 +19,7 @@
  */
 
 import type { InsertFace, Panel, Setting } from '../../src/modules/insert-rack';
+import { keyName } from '../../src/modules/insert-kit';
 import type { TapeStore } from '../../src/modules/masking-tape';
 import { dotName } from '../../src/views/xtm/lib/dot-name';
 
@@ -49,7 +50,8 @@ const PANEL: Panel = {
     { kind: 'led', label: 'IN', at: [R, 40], colour: 'red', meter: 'lamp' },
     { kind: 'wire', from: [R, 40], to: [R, 31] },
     { kind: 'push', key: 'insert', label: 'IN (lit: leveling)', at: [R, 31], d: 9, colour: 'red' },
-    { kind: 'text', at: [R - 9, 27], s: 'IN', size: 2.4 },
+    // its short name letter over letter beside the key (user, 2026-12-13: every on key named as the M466's EQ / INS)
+    keyName('LEV', [R, 31]),
   ],
 };
 
