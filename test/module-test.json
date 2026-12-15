@@ -1,6 +1,6 @@
 {
   "views": [
-    {"view": "level", "minModules": 20, "models": ["M406L"]}
+    {"view": "level", "tab": 2, "minModules": 10, "models": ["M406L"]}
   ],
   "rust": {"crates": ["wbs-leveler"]},
   "api": [
