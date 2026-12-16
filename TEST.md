@@ -28,7 +28,7 @@ node tools/module-test.mjs Leveler.WBSps.ca
 ```
 
 It runs what [test/module-test.json](test/module-test.json) lists: links, the XTM opened headless on PROCESSING ▸
-LEVEL (the M406Ls in rack 2, nothing spilling out of a module), and `/api/racks` when the Tap answers.
+LEVEL (the M406Ls in bucket 2, nothing spilling out of a module), and `/api/racks` when the Tap answers.
 
 ## By hand
 

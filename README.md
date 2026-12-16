@@ -5,8 +5,8 @@ arrive at every level; the M406L rides each to a **loudness target** (BS.1770 sh
 the faders start from the same place. In a pause it holds its gain, so it never lifts the room.
 
 The M406 Compressor Limiter family, L for leveler. From the DSP Modules Audit of 2026-12-13 (2026|59), item 1.4
-([XTM.WBSps.ca#119](https://github.com/WardBeckSystems/XTM.WBSps.ca/issues/119)); it stands in the XTM's LEVEL rack
-(PROCESSING ▸ LEVEL, rack 2).
+([XTM.WBSps.ca#119](https://github.com/WardBeckSystems/XTM.WBSps.ca/issues/119)); it stands in the XTM's LEVEL bucket
+(PROCESSING ▸ LEVEL, bucket 2).
 
 ## Controls
 
@@ -32,9 +32,9 @@ Meters: `gain_db`, `in_lufs`, `out_lufs`, `off_target_lu` (the VU: 0 = on target
 ## Layout
 
 - `rust/`: the DSP, crate `wbs-leveler` (its own workspace). Ward-Beck-Plugin-Core's inserts take it by git URL as the
-  insert `M406L`; the Audio Tap runs it in its racks (`/api/racks`, ids `M406L` … `M406L.10`, output
+  insert `M406L`; the Audio Tap runs it in its buckets (`/api/racks`, ids `M406L` … `M406L.10`, output
   `<source>.Leveled`).
-- `web/M406L.ts`: the face, for the XTM's LEVEL rack (`src/views/level-view.ts` in the XTM).
+- `web/M406L.ts`: the face, for the XTM's LEVEL bucket (`src/views/level-view.ts` in the XTM).
 - [TEST.md](TEST.md), [test/module-test.json](test/module-test.json): the tests.
 
 ## Licence
