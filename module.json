@@ -11,9 +11,9 @@
       "engine": { "plugin": "racks", "device": "M406L.*" },
       "io": { "in": "audio", "out": "audio" },
       "guide": [
-        "PUSH the bottom screw to open RECEIVER.",
-        "PICK the source at RECEIVER.",
-        "SET LEV in.",
+        "PUSH the bottom screw. PICK the source.",
+        "PUSH the screw again to close it.",
+        "PUSH LEV until its lamp lights.",
         "TURN TARGET to the loudness you want.",
         "TURN MAX for the most gain change.",
         "TURN GATE just above the room noise.",
