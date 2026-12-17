@@ -27,11 +27,15 @@
 use serde_json::{json, Map, Value};
 use std::collections::VecDeque;
 
-/// The ranges of the controls. Why: `set` checks each against them, and the face draws them.
+/// TARGET, LUFS: lowest and highest. Why: `set` checks each control against its range, and the face draws them.
 pub const TARGET_LUFS: (f32, f32) = (-24.0, -16.0);
+/// MAX GAIN, dB: the most it lifts or cuts.
 pub const MAX_GAIN_DB: (f32, f32) = (0.0, 15.0);
+/// RISE, s: how fast the gain goes up.
 pub const RISE_S: (f32, f32) = (1.0, 30.0);
+/// FALL, s: how fast the gain comes down.
 pub const FALL_S: (f32, f32) = (1.0, 30.0);
+/// GATE, LUFS: quieter than this is a pause, and the gain holds.
 pub const GATE_LUFS: (f32, f32) = (-70.0, -30.0);
 /// The short-term window, in 100 ms blocks (3 s, BS.1770 / EBU R 128). Why: a leveler follows the talker, not the syllable.
 const SHORT_BLOCKS: usize = 30;

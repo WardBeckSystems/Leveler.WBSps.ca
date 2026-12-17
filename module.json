@@ -1,0 +1,24 @@
+{
+  "modules": [
+    {
+      "model": "M406L",
+      "name": "Leveler",
+      "does": "RIDES SPEECH TO ONE LOUDNESS",
+      "view": "level",
+      "archive": null,
+      "from": "M406",
+      "core": { "repo": "WardBeckSystems/Leveler.WBSps.ca", "path": "rust/src", "crate": "wbs-leveler" },
+      "engine": { "plugin": "racks", "device": "M406L.*" },
+      "io": { "in": "audio", "out": "audio" },
+      "guide": [
+        "PUSH the bottom screw to open RECEIVER.",
+        "PICK the source at RECEIVER.",
+        "SET LEV in.",
+        "TURN TARGET to the loudness you want.",
+        "TURN MAX for the most gain change.",
+        "TURN GATE just above the room noise.",
+        "WATCH the needle settle at 0 VU."
+      ]
+    }
+  ]
+}

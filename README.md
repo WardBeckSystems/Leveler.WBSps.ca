@@ -8,6 +8,11 @@ The M406 Compressor Limiter family, L for leveler. From the DSP Modules Audit of
 ([XTM.WBSps.ca#119](https://github.com/WardBeckSystems/XTM.WBSps.ca/issues/119)); it stands in the XTM's LEVEL bucket
 (PROCESSING ▸ LEVEL, bucket 2).
 
+## On a job
+
+Put one on each voice before its fader. The voices then come to the faders at the same loudness. The change is slow, so
+put a compressor or a limiter after it for fast peaks. Set GATE just above the room noise.
+
 ## Controls
 
 | Control  | Range            | What it does |
@@ -35,6 +40,7 @@ Meters: `gain_db`, `in_lufs`, `out_lufs`, `off_target_lu` (the VU: 0 = on target
   insert `M406L`; the Audio Tap runs it in its buckets (`/api/racks`, ids `M406L` … `M406L.10`, output
   `<source>.Leveled`).
 - `web/M406L.ts`: the face, for the XTM's LEVEL bucket (`src/views/level-view.ts` in the XTM).
+- [rust/examples/use_it.rs](rust/examples/use_it.rs): the module in your own Rust program.
 - [TEST.md](TEST.md), [test/module-test.json](test/module-test.json): the tests.
 
 ## Licence

@@ -32,7 +32,7 @@ LEVEL (the M406Ls in bucket 2, nothing spilling out of a module), and `/api/rack
 
 ## By hand
 
-Start the Audio Tap and open the XTM, PROCESSING ▸ LEVEL, rack 2.
+Start the Audio Tap and open the XTM, PROCESSING ▸ LEVEL, bucket 2.
 
 1. On an M406L pick a flow on the RECEIVER: a commentator, a caller. Its output is `<source>.Leveled`.
 2. Talk quietly, then loudly: the gain screen rides (+ lifts, − cuts); the VU settles at 0 (on TARGET) in seconds.
