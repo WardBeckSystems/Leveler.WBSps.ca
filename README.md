@@ -39,12 +39,12 @@ Hold the model number M406L for 0.6 s: the board opens.
 <!-- made:use -->
 Open the XTM at [#level-2](https://xtm.wbsps.ca/#level-2). The [Ward-Beck Audio Tap](https://github.com/WardBeckSystems/Ward-Beck-Audio-Tap) must run on the same computer.
 
-1. PUSH the bottom screw. PICK the source.
-2. PUSH the screw again to close it.
-3. PUSH LEV until its lamp lights.
-4. TURN TARGET to the loudness you want.
-5. TURN MAX for the most gain change.
-6. TURN GATE just above the room noise.
+1. PUSH the bottom screw.
+2. PICK the source at RECEIVER.
+3. PUSH the screw again to close it.
+4. PUSH LEV until its lamp lights.
+5. TURN TARGET to the loudness you want.
+6. TURN MAX for the most gain change.
 7. WATCH the needle settle at 0 VU.
 <!-- /made:use -->
 
