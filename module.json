@@ -7,7 +7,7 @@
       "view": "level",
       "archive": null,
       "from": "M406",
-      "core": { "repo": "WardBeckSystems/Leveler.WBSps.ca", "path": "rust/src", "crate": "wbs-leveler" },
+      "core": { "repo": "WardBeckSystems/M406L-Leveler.WBSps.ca", "path": "rust/src", "crate": "wbs-leveler" },
       "engine": { "plugin": "racks", "device": "M406L.*" },
       "io": { "in": "audio", "out": "audio" },
       "guide": [

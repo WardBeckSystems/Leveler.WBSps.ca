@@ -3,7 +3,7 @@
 <!-- made:top -->
 | Module | What it does | Live module | Archive document | Core code |
 |---|---|---|---|---|
-| **M406L Leveler** | RIDES SPEECH TO ONE LOUDNESS | [#level-2](https://xtm.wbsps.ca/#level-2) | new; from [M406](https://github.com/WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter) | [wbs-leveler](https://github.com/WardBeckSystems/Leveler.WBSps.ca/tree/main/rust/src) |
+| **M406L Leveler** | RIDES SPEECH TO ONE LOUDNESS | [#level-2](https://xtm.wbsps.ca/#level-2) | new; from [M406](https://github.com/WardBeckSystems/MODULES.DYNAMICS.M406-Compressor-Limiter) | [wbs-leveler](https://github.com/WardBeckSystems/M406L-Leveler.WBSps.ca/tree/main/rust/src) |
 <!-- /made:top -->
 
 A slow AGC for the Ward-Beck XTM and the Ward-Beck Audio Tap. Commentators, callers, remote guests and IFB returns
@@ -146,7 +146,7 @@ All of them, with their values now: `GET /api/params`.
 <!-- made:hooks -->
 ### DSP and engine
 
-Crate [`wbs-leveler`](https://github.com/WardBeckSystems/Leveler.WBSps.ca/tree/main/rust/src). The code states no latency.
+Crate [`wbs-leveler`](https://github.com/WardBeckSystems/M406L-Leveler.WBSps.ca/tree/main/rust/src). The code states no latency.
 
 | Public item | What it does |
 |---|---|
@@ -183,7 +183,7 @@ In `Cargo.toml`:
 
 ```toml
 [dependencies]
-wbs-leveler = { git = "https://github.com/WardBeckSystems/Leveler.WBSps.ca" }
+wbs-leveler = { git = "https://github.com/WardBeckSystems/M406L-Leveler.WBSps.ca" }
 ```
 
 The example [rust/examples/use_it.rs](rust/examples/use_it.rs):
