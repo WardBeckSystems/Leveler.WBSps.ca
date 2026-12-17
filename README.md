@@ -69,7 +69,7 @@ Meters: `gain_db`, `in_lufs`, `out_lufs`, `off_target_lu` (the VU: 0 = on target
 | M406L | in | any MXL flow (RECEIVER) | 1 … 64 | the rate of the flow |
 | M406L | out | `wbs-rack-m406l`, named `<source>.Leveled` | as the input | as the input |
 
-Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `racks/m406l/target_lufs` is `GetRacksM406lTargetLufs` and `SetRacksM406lTargetLufs`.
+Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `racks/m406l/target_lufs` is `GetRacksM406lTargetLufs` and `SetRacksM406lTargetLufs`; by OSC, the address `/racks/m406l/target_lufs`.
 <!-- /made:io -->
 
 ## API
